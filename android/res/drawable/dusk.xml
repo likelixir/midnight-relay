@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- A striped sunset and the towers beside the expressway. -->
+    <path android:fillColor="#080E25" android:pathData="M0,0H108V108H0Z" />
+    <path android:fillColor="#191740" android:pathData="M0,30L54,17L108,30V63H0Z" />
+    <path android:fillColor="#3B1951" android:pathData="M0,51L54,27L108,51V60H0Z" />
+    <path android:fillColor="#FF8F5B" android:pathData="M36,36C38.4,28.7 45.6,23.5 54,23.5C62.4,23.5 69.6,28.7 72,36Z" />
+    <path android:fillColor="#FF5472" android:pathData="M35.7,37H72.3L72.9,40H35.1Z" />
+    <path android:fillColor="#FF247B" android:pathData="M35,41H73V44H35ZM35.2,45.5H72.8L72.2,48H35.8Z" />
+    <path android:fillColor="#DD1D86" android:pathData="M36.6,50H71.4L70.4,52H37.6Z" />
+    <path android:fillColor="#0A1028" android:pathData="M0,20H19V41H23V34H30V45H33V40H39V52H67V45H73V33H78V41H82V27H90V47H97V32H108V108H0Z" />
+    <path android:fillColor="#592475" android:pathData="M12,26H20V41H19V27H12ZM23,34H30V45H29V35H23ZM33,40H39V41H33ZM73,33H78V34H74V44H73ZM81,27H90V28H82V41H81Z" />
+    <path android:fillColor="#FA327C" android:pathData="M25,32H26V34H25ZM25,36H28V37H25ZM25,39H28V40H25ZM25,45H28V46H25ZM74,31H75V33H74ZM84,34H88V35H84ZM84,40H88V41H84ZM75,38H77V39H75Z" />
+    <path android:fillColor="#269DE5" android:pathData="M20,43H24V44H20ZM35,42H37V44H35ZM35,45H37V46H35ZM75,35H77V36H75ZM78,43H81V44H78ZM78,46H81V47H78ZM84,37H88V38H84Z" />
+    <path android:fillColor="#1D1B46" android:pathData="M0,71L54,65L108,71V108H0Z" />
+    <path android:fillColor="#B52978" android:pathData="M40,63L17,100H20L41,63ZM68,63L91,100H88L67,63ZM46,63L33,100H35L47,63ZM62,63L75,100H73L61,63ZM0,78H108V79H0ZM0,83H108V84.5H0Z" />
+    <path android:fillColor="#060B1F" android:pathData="M18,71L54,69L90,71L76,75H32Z" />
+    <path android:fillColor="#128DB8" android:pathData="M34,75H74L62,76H46Z" />
+</vector>

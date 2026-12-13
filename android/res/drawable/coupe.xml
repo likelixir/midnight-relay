@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <!-- Outline and mirrors. -->
+    <path android:fillColor="#070E22" android:pathData="M23,56L30,52L25,52L23,49V47H30L32,49L39,40L44,39H64L69,40L76,49L78,47H85V49L83,52H78L85,56L86,63L84,69L81,70V73L79,75H73L71,73V70H37V73L35,75H29L27,73V70L24,69L22,63Z" />
+    <path android:fillColor="#FFAA10" android:pathData="M24,48H30L32,51H26ZM84,48H78L76,51H82Z" />
+    <path android:fillColor="#FFDD2C" android:pathData="M31,53L40,41L45,40H63L68,41L77,53L83,56L84,62L82,67L75,70H33L26,67L24,62L25,56Z" />
+    <!-- Visor glass and reflections. -->
+    <path android:fillColor="#0A122A" android:pathData="M33,52L41,42H67L75,52Z" />
+    <path android:fillColor="#265585" android:pathData="M36,51L42,43H66L69,47L44,46Z" />
+    <path android:fillColor="#35CCEA" android:pathData="M36,51L42,43H59L52,44.5L43,45ZM64,43H66L72,51Z" />
+    <path android:fillColor="#C3FCFF" android:pathData="M41,45L42,43H51Z" />
+    <!-- Fenders, hood and asymmetric racing stripe. -->
+    <path android:fillColor="#FFAD13" android:pathData="M25,56L32,52L40,53L36,58H25ZM83,56L76,52L68,53L72,58H83ZM38,58H70L72,63H36Z" />
+    <path android:fillColor="#FFF7A2" android:pathData="M25,56L33,52H75L83,56L75,54H33ZM38,57H70L71,58H37Z" />
+    <path android:fillColor="#0B1228" android:pathData="M56,40H62L63,42H56ZM56,52H64L67,63H56ZM66,52H67L70,61H69Z" />
+    <path android:fillColor="#080B1E" android:pathData="M24,57H40L42,61H66L68,57H84V62L79,63H29L24,62Z" />
+    <!-- Electric headlamps. -->
+    <path android:fillColor="#21D4FA" android:pathData="M25,58H39L40,62H27L25,61ZM83,58H69L68,62H81L83,61Z" />
+    <path android:fillColor="#EEFFFF" android:pathData="M26,58H39V60H27ZM82,58H69V60H81Z" />
+    <path android:fillColor="#0D5176" android:pathData="M32,58H33V62H32ZM76,58H75V62H76Z" />
+    <!-- Splitter and air intake. -->
+    <path android:fillColor="#FC9012" android:pathData="M25,63H83L81,68L73,71H35L27,68Z" />
+    <path android:fillColor="#FFE120" android:pathData="M26,63H82L81,65H27Z" />
+    <path android:fillColor="#0A1026" android:pathData="M28,65H36L38,68H31ZM80,65H72L70,68H77ZM40,65H68L66,69H42Z" />
+    <path android:fillColor="#344569" android:pathData="M42,66H66L65,67H43ZM27,71H35V72H28ZM81,71H73V72H80Z" />
+    <path android:fillColor="#F2396E" android:pathData="M26,63H32V65H27ZM82,63H76V65H81Z" />
+    <path android:fillColor="#FFF0A0" android:pathData="M34,69H74L72,70H36Z" />
+</vector>

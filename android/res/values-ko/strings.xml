@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">미드나잇 릴레이</string>
+    <string name="webview_error">게임을 시작할 수 없습니다. Android 시스템 WebView 또는 Chrome을 업데이트한 뒤 다시 시도해 주세요.</string>
+    <string name="retry">다시 시도</string>
+    <string name="exit_game">종료</string>
+</resources>

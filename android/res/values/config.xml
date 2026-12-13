@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Midnight Relay</string>
+    <string name="webview_error">The game could not start. Update Android System WebView or Chrome, then try again.</string>
+    <string name="retry">Retry</string>
+    <string name="exit_game">Exit</string>
+    <style name="GameTheme" parent="@android:style/Theme.Material.NoActionBar">
+        <item name="android:windowFullscreen">true</item>
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowBackground">#080F24</item>
+        <item name="android:colorAccent">#FFDB35</item>
+        <item name="android:navigationBarColor">#080F24</item>
+        <item name="android:statusBarColor">#080F24</item>
+    </style>
+</resources>
